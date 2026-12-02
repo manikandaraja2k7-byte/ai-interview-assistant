@@ -3,4 +3,4 @@ from groq import Groq
 
 st.set_page_config (page_title ="ai_interview_assistant")
 st.title("AI INTERVIEW ASSISTANT")
-st.caption("Created by ")
+st.caption("Created by RAJA")
