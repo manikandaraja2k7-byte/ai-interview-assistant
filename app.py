@@ -19,7 +19,9 @@ st.caption("Manikandaraja")
 # GROQ API KEY
 # --------------------------------
 
-key = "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"
+# GROQ API KEY
+
+key = st.secrets["GROQ_API_KEY"]
 
 client = Groq(api_key=key)
 
